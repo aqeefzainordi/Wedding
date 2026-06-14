@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.invitation {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    padding: 60px 40px;
+    text-align: center;
+    animation: slideIn 0.6s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 18px;
+    color: #333;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #666;
+    font-style: italic;
+}
+
+.names {
+    margin: 40px 0;
+}
+
+.names h2 {
+    font-size: 36px;
+    color: #764ba2;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.details {
+    margin: 40px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.detail-section {
+    padding: 15px 0;
+}
+
+.detail-section h3 {
+    font-size: 14px;
+    color: #667eea;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.detail-section p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+}
+
+.rsvp {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #667eea;
+}
+
+.rsvp p {
+    font-size: 14px;
+    color: #666;
+    margin: 8px 0;
+}
+
+.rsvp a {
+    color: #764ba2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.rsvp a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .invitation {
+        padding: 40px 25px;
+    }
+    
+    .names h2 {
+        font-size: 28px;
+    }
+    
+    .invitation {
+        border-radius: 5px;
+    }
+}
